@@ -1,4 +1,4 @@
-# Salhakar Security & Reliability Assessment Report Generator
+# Security & Reliability Assessment Report Generator
 
 A small Node.js utility that programmatically generates a formatted Microsoft Word (`.docx`) report using the [`docx`](https://www.npmjs.com/package/docx) npm package. The report follows the structure required by a recruitment take-home assignment: the **Salhakar Backend & AI Engineer Security & Reliability Assessment**.
 
@@ -12,7 +12,7 @@ Instead of writing the report by hand in Word, the report is built section by se
 | `build_report.js` | Generates the blank, reusable **TEMPLATE** report with instructions and `[bracketed placeholder]` fields for the candidate to fill in. |
 | `build_report_no_issues.js` | Generates the **submitted** report, stating honestly that no live testing occurred because no written scope was received in time. |
 | `docs/Project_Documentation.pdf` | Full write-up of what this project does and how it works. |
-| `docs/Salhakar_Assessment_Task_Summary.pdf` | Summary of what the Salhakar assessment itself asked candidates to do. |
+| `docs/Salhakar_Assessment_Task_Summary.pdf` | Summary of what the assessment itself asked candidates to do. |
 
 > Generated `.docx` report files (`Salhakar_Security_Assessment_Report_*.docx`) are intentionally excluded from this repo via `.gitignore` — they're the candidate's filled-in output, not source code.
 
