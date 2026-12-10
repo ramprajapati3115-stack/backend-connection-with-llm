@@ -1,0 +1,6 @@
+node_modules/
+~$*.docx
+~$*.doc
+
+# Generated assessment report documents - not pushed to git
+Salhakar_Security_Assessment_Report_*.docx
