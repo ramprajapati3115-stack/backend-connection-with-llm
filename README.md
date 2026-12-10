@@ -39,4 +39,4 @@ node build_report_no_issues.js    # writes the submitted .docx
 
 The assignment's own guide states that receiving it is **not**, by itself, authorization to test Salhakar's live systems — a separate, written scope (authorized domains, test accounts, approved time window) was required first. That scope was not received before the submission deadline, so rather than fabricate findings or test without authorization, the generated report honestly states that no live testing occurred, while still documenting exactly what checks would be run first in each of the 9 areas once scope and access are granted.
 
-See `docs/Salhakar_Assessment_Task_Summary.pdf` for the full breakdown of the assignment's requirements.
+See `docs/_Assessment_Task_Summary.pdf` for the full breakdown of the assignment's requirements.
